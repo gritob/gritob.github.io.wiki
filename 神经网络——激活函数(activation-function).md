@@ -7,4 +7,8 @@
 
 但是在大多数情况下，数据是非线性可分的，如图2，图中的数据是不能被y=ax+b的直线区分，此时，非线性分类模型是必要的
 
+![非线性分类模型](https://github.com/gritob/gritob.github.io/blob/master/public/%E6%BF%80%E6%B4%BB%E5%87%BD%E6%95%B0-%E9%9D%9E%E7%BA%BF%E6%80%A7%E5%88%86%E7%B1%BB%E6%A8%A1%E5%9E%8B.png)
+
+
+
 
